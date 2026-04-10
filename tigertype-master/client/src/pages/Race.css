@@ -1,0 +1,113 @@
+.race-page {
+    padding-top: 5vh;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+  
+  .race-header-wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0;
+    position: relative;
+    height: 50px;
+  }
+  .race-title {
+    color: #F58025;
+    margin: 0 auto 0.5rem auto;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 0;
+  }
+  .race-container {
+    background-color: var(--container-color);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    position: relative;
+  }
+  
+  .back-button {
+    background-color: transparent;
+    border: 1px solid #F58025;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+    display: flex;
+    position: absolute;
+    z-index: 5;
+    left: 0;
+    align-items: center;
+    justify-content: center;
+    color: var(--mode-text-color);
+  }
+  
+  .back-button:hover {
+    background-color: rgba(245, 128, 37, 0.1);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .back-button span {
+    margin-right: 0.3rem;
+    font-size: 1.1rem;
+  }
+  
+  .race-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .race-info {
+    margin-bottom: 0.5rem;
+  }
+  
+  .race-content-container {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .player-status-container {
+    min-height: 60px;
+    margin-top: 1rem;
+  }
+  
+  .lobby-code {
+    display: inline-block;
+    background-color: rgba(245, 128, 37, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-family: monospace;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    border-left: 2px solid #F58025;
+    position: absolute;
+    right: 0;
+    z-index: 5;
+    margin: 0;
+    color: var(--mode-text-color);
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .race-page {
+      padding-top: 20px;
+    }
+    
+    .race-container {
+      padding: 1.5rem;
+    }
+    
+    .race-title {
+      font-size: 1.5rem;
+    }
+    
+    .player-status-container {
+      min-height: 50px;
+    }
+  }

@@ -1,0 +1,102 @@
+.edit-profile {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+.edit-profile h1 { font-size: 24px; margin-bottom: 24px; }
+
+.edit-section { margin-bottom: 20px; }
+.edit-section h3 { font-size: 16px; font-weight: 700; margin-bottom: 16px; }
+
+.form-group { margin-bottom: 16px; }
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  color: var(--text);
+  font-size: 14px;
+  resize: vertical;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Platforms */
+.platform-toggles { display: flex; flex-direction: column; gap: 8px; }
+.platform-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.platform-toggle-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  min-width: 140px;
+  text-align: left;
+}
+.platform-toggle.active .platform-toggle-btn {
+  background: rgba(255, 107, 0, 0.15);
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.gamertag-input {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  color: var(--text);
+  font-size: 13px;
+  flex: 1;
+}
+
+/* Games */
+.game-edit-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+.game-edit-name { flex: 1; font-weight: 500; font-size: 14px; }
+.game-edit-rank { color: var(--text-secondary); font-size: 13px; }
+
+.add-game-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+.add-game-form select,
+.add-game-form input {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  color: var(--text);
+  font-size: 13px;
+}
+.add-game-form select { flex: 1; }
+.add-game-form input { width: 140px; }
+
+/* Actions */
+.edit-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}

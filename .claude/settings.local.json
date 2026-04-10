@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs -I {} basename {})",
+      "Bash(python3 -c \"import pypdf; print\\('pypdf available'\\)\")",
+      "Bash(python3 -c \"import pdfplumber; print\\('pdfplumber available'\\)\")",
+      "Bash(pip3 install:*)",
+      "Bash(python3)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(pdftoppm -png -r 200 \"/Users/calvinandoh/Desktop/Princeton E-Sports/Princeton Esports Design Doc.pdf\" /tmp/esports_design_page)",
+      "Bash(npm install:*)",
+      "Bash(npx vite:*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

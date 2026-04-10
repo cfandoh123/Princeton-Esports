@@ -1,0 +1,40 @@
+.games-page { max-width: 1000px; margin: 0 auto; padding: 32px 24px; }
+.games-page h1 { font-size: 24px; margin-bottom: 16px; }
+
+.category-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+.category-btn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.category-btn.active, .category-btn:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.game-card { text-decoration: none; color: var(--text); transition: border-color 0.2s; }
+.game-card:hover { border-color: var(--primary); }
+.game-card-header h3 { font-size: 16px; margin-bottom: 4px; }
+.game-category { font-size: 12px; color: var(--text-muted); }
+.ranked-tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 8px;
+  background: rgba(255, 107, 0, 0.15);
+  color: var(--primary);
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.team-size {
+  margin-left: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}

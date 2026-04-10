@@ -1,0 +1,29 @@
+.stats-row {
+  display: flex;
+  gap: 16px;
+}
+.stats-row-item {
+  flex: 1;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: center;
+}
+.stats-row-value {
+  display: block;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--primary);
+}
+.stats-row-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .stats-row { flex-wrap: wrap; }
+  .stats-row-item { flex: 1 1 calc(50% - 8px); }
+}

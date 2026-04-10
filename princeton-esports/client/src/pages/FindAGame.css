@@ -1,0 +1,76 @@
+.find-a-game {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+.find-a-game h1 { font-size: 24px; margin-bottom: 4px; }
+.subtitle { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+
+.search-filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  color: var(--text);
+  font-size: 14px;
+}
+.search-input:focus { outline: none; border-color: var(--primary); }
+.filter-select {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  color: var(--text);
+  font-size: 14px;
+}
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.filter-checkbox input { accent-color: var(--primary); }
+
+.search-results { margin-top: 24px; display: flex; flex-direction: column; gap: 8px; }
+.searching-text, .no-results { color: var(--text-muted); font-size: 14px; text-align: center; padding: 32px; }
+
+.player-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.2s;
+}
+.player-card:hover { border-color: var(--primary); }
+
+.player-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+.player-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+.player-info { flex: 1; }
+.player-name { display: block; font-weight: 600; font-size: 15px; }
+.player-netid { display: block; color: var(--text-muted); font-size: 13px; }

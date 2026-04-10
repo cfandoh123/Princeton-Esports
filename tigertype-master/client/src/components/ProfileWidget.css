@@ -1,0 +1,128 @@
+.profile-widget {
+  display: flex;
+  width: 100%;
+  height: 4rem;
+  align-items: center;
+  background-color: var(--secondary-color);
+  padding: 0 0.8rem;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.profile-widget-clickable {
+  display: block;
+  width: 100%;
+}
+
+.profile-widget:hover {
+  transition: background-color 0.2s ease;
+  background-color: var(--hover-color);
+}
+
+.profile-image {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 0.7rem;
+  flex-shrink: 0;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.profile-name {
+  font-weight: 600;
+  color: var(--mode-text-color);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 1px;
+}
+
+.profile-details {
+  display: flex;
+  align-items: center;
+  color: var(--text-color-secondary);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Inline title next to details */
+.profile-title-inline {
+  margin-left: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #F58025;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 1;
+}
+
+.profile-titles,
+.profile-title-badge {
+  display: none;
+}
+
+/* --- Navbar Specific Styles --- */
+.navbar-links .profile-widget {
+  width: auto;
+  height: 3.5rem;
+  padding: 0 0.6rem;
+  margin-left: 0.5rem;
+  max-width: 150px;
+  overflow: hidden;
+}
+
+.navbar-links .profile-image {
+  width: 30px;
+  height: 30px;
+  margin-right: 0.5rem;
+}
+
+.navbar-links .profile-name {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+.navbar-links .profile-details {
+  flex-direction: column;
+  align-items: flex-start;
+  white-space: normal;
+  font-size: 0.75rem; 
+  line-height: 1.1;
+}
+
+.navbar-links .profile-title-inline {
+  display: none; /* Hide the inline version in navbar */
+}
+
+.profile-title-newline {
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: #F58025;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 1px;
+  width: 100%;
+}
+
+/* Style for no title text */
+.no-title-text {
+  color: #888888;
+  font-style: italic;
+}
